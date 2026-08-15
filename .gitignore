@@ -1,0 +1,14 @@
+.godot/
+bin/
+/android/
+.git/
+.idea/
+.vs/
+.cursor/
+.DS_Store
+publish/
+Properties/
+packages/
+.editorconfig
+*.user
+Directory.Build.props

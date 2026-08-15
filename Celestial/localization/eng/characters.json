@@ -1,0 +1,16 @@
+{
+  "CELESTIAL-CELESTIAL.title": "The Celestial",
+  "CELESTIAL-CELESTIAL.titleObject": "The Celestial",
+  "CELESTIAL-CELESTIAL.description": "A wanderer from beyond the Spire.\nDraws power from distant stars.",
+  "CELESTIAL-CELESTIAL.pronounObject": "them",
+  "CELESTIAL-CELESTIAL.possessiveAdjective": "their",
+  "CELESTIAL-CELESTIAL.pronounPossessive": "theirs",
+  "CELESTIAL-CELESTIAL.pronounSubject": "they",
+  "CELESTIAL-CELESTIAL.goldMonologue": "The stars align. Fortune follows.",
+  "CELESTIAL-CELESTIAL.eventDeathPrevention": "Not yet. The sky still has work for me.",
+  "CELESTIAL-CELESTIAL.aromaPrinciple": "Starlight",
+  "CELESTIAL-CELESTIAL.cardsModifierTitle": "Celestial Cards",
+  "CELESTIAL-CELESTIAL.cardsModifierDescription": "Celestial cards will now appear in rewards and shops.",
+  "CELESTIAL-CELESTIAL.banter.alive.endTurnPing": "The heavens wait for no one.",
+  "CELESTIAL-CELESTIAL.banter.dead.endTurnPing": "..."
+}
